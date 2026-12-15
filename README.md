@@ -212,8 +212,8 @@ AI-Based-Intrusion-Detection-System/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
+git clone https://github.com/palemdhamini-sudo/Explainable-Multiclass-AI-Intrusion-Detection-System.git
+cd Explainable-Multiclass-AI-Intrusion-Detection-System
 ```
 
 Replace the URL with the actual repository URL after publication.
