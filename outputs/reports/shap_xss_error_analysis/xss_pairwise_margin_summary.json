@@ -1,0 +1,16 @@
+{
+    "actual_xss_records": 98,
+    "correct_xss": 32,
+    "predicted_as_brute_force": 65,
+    "predicted_as_other": 1,
+    "background_samples": 100,
+    "shap_shape": [
+        98,
+        78,
+        15
+    ],
+    "shap_calculation_seconds": 592.19,
+    "xss_class_id": 14,
+    "brute_force_class_id": 12,
+    "model": "xgboost_weighted_multiclass.pkl"
+}

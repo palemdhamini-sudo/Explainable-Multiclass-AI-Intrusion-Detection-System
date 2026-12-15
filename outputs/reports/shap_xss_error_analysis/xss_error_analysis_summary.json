@@ -1,0 +1,24 @@
+{
+    "model": "Weighted XGBoost Multiclass",
+    "dataset": "CICIDS2017",
+    "analysis": "Correct XSS predictions versus XSS misclassified as Brute Force",
+    "total_actual_xss_records": 98,
+    "correct_xss_records": 32,
+    "xss_to_brute_force_records": 65,
+    "xss_to_other_class_records": 1,
+    "correct_xss_recall_within_selected_records": 0.32653061224489793,
+    "background_samples": 100,
+    "feature_count": 78,
+    "class_count": 15,
+    "shap_version": "0.51.0",
+    "explainer": "Interventional TreeExplainer",
+    "feature_perturbation": "interventional",
+    "output_scale": "raw model output",
+    "random_state": 42,
+    "shap_array_shape": [
+        98,
+        78,
+        15
+    ],
+    "shap_calculation_time_seconds": 592.64
+}

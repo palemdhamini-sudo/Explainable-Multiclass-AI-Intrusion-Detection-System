@@ -1,0 +1,23 @@
+{
+    "dataset": "CICIDS2017 validation",
+    "total_records": 378120,
+    "total_attack_records": 63861,
+    "total_benign_records": 314259,
+    "total_bot_records": 292,
+    "mean_attack_probability": 0.16951444745063782,
+    "bot_attack_probability": {
+        "mean": 0.9391847252845764,
+        "median": 0.9996060729026794,
+        "minimum": 0.004807591438293457,
+        "maximum": 0.9999957084655762
+    },
+    "thresholds_evaluated": [
+        0.5,
+        0.45,
+        0.4,
+        0.35,
+        0.3,
+        0.25
+    ],
+    "note": "Thresholds are evaluated on validation data only. Attack detection recall for Bot is distinct from multiclass Bot classification recall."
+}

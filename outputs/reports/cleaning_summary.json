@@ -1,0 +1,32 @@
+{
+    "files_processed": 8,
+    "total_rows_read": 2830743,
+    "invalid_rows_removed": 2867,
+    "duplicates_removed": 307078,
+    "final_rows": 2520798,
+    "final_columns": 79,
+    "number_of_classes": 15,
+    "feature_count": 78,
+    "encoding_replacement_labels": [
+        "Web Attack � Brute Force",
+        "Web Attack � Sql Injection",
+        "Web Attack � XSS"
+    ],
+    "final_labels": [
+        "BENIGN",
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack - Brute Force",
+        "Web Attack - Sql Injection",
+        "Web Attack - XSS"
+    ]
+}

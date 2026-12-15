@@ -1,0 +1,22 @@
+{
+    "dataset": "CICIDS2017",
+    "task": "15-class multiclass classification",
+    "experiment": "Square-root inverse-frequency sample weighting",
+    "training_records": 1764558,
+    "validation_records": 378120,
+    "number_of_features": 78,
+    "number_of_classes": 15,
+    "random_state": 42,
+    "weighting_method": "sqrt(N / (K * class_count))",
+    "maximum_class_weight_before_normalization": 10.0,
+    "xgboost_estimators": 300,
+    "xgboost_tree_method": "hist",
+    "training_time_seconds": 1720.0720267295837,
+    "prediction_time_seconds": 17.821640253067017,
+    "accuracy": 0.9987887443139744,
+    "macro_precision": 0.9019380126831994,
+    "macro_recall": 0.9178155302046169,
+    "macro_f1": 0.9083264694297041,
+    "weighted_f1": 0.9988029677132761,
+    "balanced_accuracy": 0.9178155302046169
+}

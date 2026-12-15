@@ -1,0 +1,39 @@
+{
+    "model": "Weighted XGBoost Multiclass",
+    "shap_version": "0.51.0",
+    "explainer_method": "Interventional TreeExplainer",
+    "background_method": "Random sample from training split",
+    "background_samples_used": 100,
+    "explanation_samples": 300,
+    "feature_count": 78,
+    "class_count": 15,
+    "class_names": [
+        "BENIGN",
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack - Brute Force",
+        "Web Attack - Sql Injection",
+        "Web Attack - XSS"
+    ],
+    "random_state": 42,
+    "shap_array_shape": [
+        300,
+        78,
+        15
+    ],
+    "aggregation": "Mean absolute SHAP across explanation samples and output classes",
+    "summary_plot_type": "Separate two-dimensional class-specific beeswarm plots",
+    "shap_calculation_time_seconds": 1267.47,
+    "explainer_initialization_time_seconds": 2.28,
+    "feature_perturbation": "interventional",
+    "model_output": "raw model output"
+}

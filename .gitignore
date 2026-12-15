@@ -1,0 +1,69 @@
+﻿# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+.pypirc
+
+# Dataset files are not distributed with this repository
+dataset/
+
+# Temporary files, logs and operating-system files
+*.log
+*.tmp
+*.bak
+tempCodeRunnerFile.py
+.DS_Store
+Thumbs.db
+
+# Python packaging and test artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Keep only the three model artifacts required by the dashboard
+outputs/models/*
+!outputs/models/cicids2017_feature_columns.pkl
+!outputs/models/cicids2017_label_encoder.pkl
+!outputs/models/xgboost_weighted_multiclass.pkl
+
+# Exclude large record-level and temporary prediction exports
+outputs/reports/atrs_multiclass/multiclass_attack_likelihood_test.csv
+outputs/reports/atrs_multiclass/final_risk_report/atrs_final_record_level_report.csv
+outputs/reports/atrs_multiclass/dashboard_test_sample.csv
+outputs/reports/atrs_multiclass/bot_error_analysis/bot_record_predictions.csv
+outputs/reports/atrs_multiclass/calibration/high_risk_false_positives.csv
+outputs/reports/atrs_multiclass/calibration/low_score_false_negatives.csv
+
+# Exclude legacy binary-experiment reports
+outputs/reports/classification_report.csv
+outputs/reports/final_results.csv
+outputs/reports/model_comparison.csv
+outputs/reports/risk_scores.csv
+
+# Exclude legacy root-level graphs; retain organized experiment graphs
+outputs/graphs/*.png

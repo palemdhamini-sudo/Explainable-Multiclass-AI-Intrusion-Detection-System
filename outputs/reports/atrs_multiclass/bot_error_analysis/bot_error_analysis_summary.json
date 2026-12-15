@@ -1,0 +1,13 @@
+{
+    "analysis": "Bot false-negative feature comparison",
+    "test_bot_records": 292,
+    "correctly_predicted_bot": 277,
+    "predicted_as_benign": 15,
+    "predicted_as_other_attack": 0,
+    "features_compared": 78,
+    "mann_whitney_bh_significant_features": 35,
+    "ranking_method": "Absolute standardized mean difference",
+    "statistical_test": "Two-sided Mann-Whitney U test",
+    "multiple_testing_correction": "Benjamini-Hochberg",
+    "interpretation_warning": "Exploratory test-set analysis. The missed group is small. Feature associations are not causal, and p-values do not establish generalization."
+}

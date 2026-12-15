@@ -1,0 +1,14 @@
+{
+    "threshold": 0.5,
+    "true_negatives": 313977,
+    "false_positives": 282,
+    "false_negatives": 24,
+    "true_positives": 63837,
+    "precision": 0.9956019276657465,
+    "recall": 0.9996241837741344,
+    "f1": 0.9976090014064698,
+    "roc_auc": 0.9999775996375275,
+    "average_precision": 0.9998872291750047,
+    "brier_score": 0.0007348501836960285,
+    "expected_calibration_error_10_bins": 0.0005787384733343037
+}

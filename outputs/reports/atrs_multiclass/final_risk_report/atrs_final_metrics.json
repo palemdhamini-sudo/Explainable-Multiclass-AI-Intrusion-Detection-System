@@ -1,0 +1,23 @@
+{
+    "dataset": "CICIDS2017",
+    "evaluation_split": "Untouched test set",
+    "total_records": 378120,
+    "actual_attack_records": 63861,
+    "actual_benign_records": 314259,
+    "attack_alert_threshold": 0.35,
+    "true_positive": 63842,
+    "false_positive": 295,
+    "false_negative": 19,
+    "true_negative": 313964,
+    "attack_precision": 0.9954004708670502,
+    "attack_recall": 0.9997024788211898,
+    "attack_f1": 0.9975468366693229,
+    "benign_false_positive_rate": 0.0009387161545094969,
+    "category_definitions": {
+        "Low": "0 to 25",
+        "Moderate": "Greater than 25 to 50",
+        "High": "Greater than 50 to 75",
+        "Critical": "Greater than 75 to 100"
+    },
+    "interpretation": "Categories represent model-estimated attack likelihood, not real-world attack severity."
+}

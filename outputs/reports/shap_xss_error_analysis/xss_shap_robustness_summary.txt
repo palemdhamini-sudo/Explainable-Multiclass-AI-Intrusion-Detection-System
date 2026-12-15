@@ -1,0 +1,13 @@
+SHAP DIFFERENCE ROBUSTNESS ANALYSIS
+============================================================
+Correct records: 32
+Error records: 65
+Features tested: 78
+Permutations per feature: 10000
+
+Mann-Whitney significant after BY: 13
+Permutation significant after BY: 23
+Near-constant features flagged: 27
+Features with agreement across both BY-adjusted tests: 12
+
+Important: The permutation test assumes exchangeability of records between the two groups under the null. It does not account for capture/session clustering. These results are exploratory, not causal evidence.

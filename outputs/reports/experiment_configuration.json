@@ -1,0 +1,34 @@
+{
+    "dataset": "CICIDS2017",
+    "total_records": 2520798,
+    "feature_count": 78,
+    "class_count": 15,
+    "class_names": [
+        "BENIGN",
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack - Brute Force",
+        "Web Attack - Sql Injection",
+        "Web Attack - XSS"
+    ],
+    "train_records": 1764558,
+    "validation_records": 378120,
+    "test_records": 378120,
+    "random_state": 42,
+    "split_ratio": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "feature_dtype": "float32",
+    "scaling": "Not applied; tree-based models"
+}

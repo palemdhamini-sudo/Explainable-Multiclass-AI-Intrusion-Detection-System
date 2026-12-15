@@ -1,0 +1,13 @@
+{
+    "dataset": "CICIDS2017",
+    "task": "15-class multiclass classification",
+    "training_records": 1764558,
+    "validation_records": 378120,
+    "number_of_features": 78,
+    "number_of_classes": 15,
+    "random_state": 42,
+    "class_weighting": "Not applied in baseline",
+    "random_forest_max_samples_per_tree": 300000,
+    "xgboost_tree_method": "hist",
+    "xgboost_estimators": 300
+}

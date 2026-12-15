@@ -1,0 +1,72 @@
+{
+    "dataset": "CICIDS2017 untouched test split",
+    "total_records": 378120,
+    "thresholds": [
+        0.5,
+        0.35,
+        0.25
+    ],
+    "results": [
+        {
+            "Threshold": 0.5,
+            "TN": 313977,
+            "FP": 282,
+            "FN": 24,
+            "TP": 63837,
+            "AttackPrecision": 0.9956019276657465,
+            "AttackRecall": 0.9996241837741344,
+            "AttackF1": 0.9976090014064698,
+            "BenignFPR": 0.000897349001937892,
+            "BotTotal": 292,
+            "BotDetectedAsAttack": 277,
+            "BotAttackDetectionRecall": 0.9486301369863014,
+            "BotCorrectlyClassified": 277,
+            "BotMulticlassRecall": 0.9486301369863014,
+            "TotalAlerts": 64119,
+            "ROC_AUC": 0.9999775996375275,
+            "AveragePrecision": 0.9998872291750047,
+            "BrierScore": 0.000734850240405649
+        },
+        {
+            "Threshold": 0.35,
+            "TN": 313964,
+            "FP": 295,
+            "FN": 19,
+            "TP": 63842,
+            "AttackPrecision": 0.9954004708670502,
+            "AttackRecall": 0.9997024788211898,
+            "AttackF1": 0.997546836669323,
+            "BenignFPR": 0.0009387161545094969,
+            "BotTotal": 292,
+            "BotDetectedAsAttack": 280,
+            "BotAttackDetectionRecall": 0.958904109589041,
+            "BotCorrectlyClassified": 277,
+            "BotMulticlassRecall": 0.9486301369863014,
+            "TotalAlerts": 64137,
+            "ROC_AUC": 0.9999775996375275,
+            "AveragePrecision": 0.9998872291750047,
+            "BrierScore": 0.000734850240405649
+        },
+        {
+            "Threshold": 0.25,
+            "TN": 313950,
+            "FP": 309,
+            "FN": 15,
+            "TP": 63846,
+            "AttackPrecision": 0.9951835398643909,
+            "AttackRecall": 0.999765114858834,
+            "AttackF1": 0.9974690663667042,
+            "BenignFPR": 0.0009832653957404561,
+            "BotTotal": 292,
+            "BotDetectedAsAttack": 284,
+            "BotAttackDetectionRecall": 0.9726027397260274,
+            "BotCorrectlyClassified": 277,
+            "BotMulticlassRecall": 0.9486301369863014,
+            "TotalAlerts": 64155,
+            "ROC_AUC": 0.9999775996375275,
+            "AveragePrecision": 0.9998872291750047,
+            "BrierScore": 0.000734850240405649
+        }
+    ],
+    "note": "Thresholds were selected for comparison using validation results. Test results were not used for threshold selection."
+}

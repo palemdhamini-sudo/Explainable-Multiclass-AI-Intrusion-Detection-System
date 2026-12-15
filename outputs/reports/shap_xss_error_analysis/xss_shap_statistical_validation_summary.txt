@@ -1,0 +1,10 @@
+XSS SHAP STATISTICAL VALIDATION
+============================================================
+Correct XSS records: 32
+XSS-to-Brute-Force errors: 65
+Features tested: 78
+Bootstrap repetitions: 5000
+Features significant after BH correction: 21
+Features with bootstrap CI excluding zero: 28
+
+Note: Bootstrap intervals are unadjusted 95% intervals. Statistical tests compare the two observed record groups.

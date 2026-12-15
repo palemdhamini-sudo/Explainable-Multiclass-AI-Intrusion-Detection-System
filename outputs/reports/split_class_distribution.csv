@@ -1,0 +1,46 @@
+Split,Class_ID,Class_Name,Count
+train,0,BENIGN,1466539
+train,1,Bot,1364
+train,2,DDoS,89610
+train,3,DoS GoldenEye,7200
+train,4,DoS Hulk,120992
+train,5,DoS Slowhttptest,3660
+train,6,DoS slowloris,3769
+train,7,FTP-Patator,4152
+train,8,Heartbleed,8
+train,9,Infiltration,25
+train,10,PortScan,63486
+train,11,SSH-Patator,2253
+train,12,Web Attack - Brute Force,1029
+train,13,Web Attack - Sql Injection,15
+train,14,Web Attack - XSS,456
+validation,0,BENIGN,314259
+validation,1,Bot,292
+validation,2,DDoS,19202
+validation,3,DoS GoldenEye,1543
+validation,4,DoS Hulk,25927
+validation,5,DoS Slowhttptest,784
+validation,6,DoS slowloris,808
+validation,7,FTP-Patator,889
+validation,8,Heartbleed,2
+validation,9,Infiltration,5
+validation,10,PortScan,13604
+validation,11,SSH-Patator,483
+validation,12,Web Attack - Brute Force,221
+validation,13,Web Attack - Sql Injection,3
+validation,14,Web Attack - XSS,98
+test,0,BENIGN,314259
+test,1,Bot,292
+test,2,DDoS,19202
+test,3,DoS GoldenEye,1543
+test,4,DoS Hulk,25927
+test,5,DoS Slowhttptest,784
+test,6,DoS slowloris,808
+test,7,FTP-Patator,890
+test,8,Heartbleed,1
+test,9,Infiltration,6
+test,10,PortScan,13604
+test,11,SSH-Patator,483
+test,12,Web Attack - Brute Force,220
+test,13,Web Attack - Sql Injection,3
+test,14,Web Attack - XSS,98

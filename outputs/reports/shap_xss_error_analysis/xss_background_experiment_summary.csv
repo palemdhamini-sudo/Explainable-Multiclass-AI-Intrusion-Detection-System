@@ -1,0 +1,4 @@
+Seed,Background_Size,SHAP_Time_Seconds,Top_15_Features
+42,100,580.9450933933258,"Flow IAT Min, Fwd IAT Min, Init_Win_bytes_backward, Fwd IAT Max, Fwd IAT Std, Flow IAT Max, Flow IAT Mean, Init_Win_bytes_forward, Max Packet Length, Flow IAT Std, Fwd IAT Mean, Fwd IAT Total, Fwd Packets/s, Fwd Header Length, Bwd IAT Mean"
+123,100,557.1153140068054,"Flow IAT Min, Fwd IAT Min, Init_Win_bytes_backward, Fwd IAT Max, Fwd IAT Std, Flow IAT Max, Init_Win_bytes_forward, Flow IAT Mean, Max Packet Length, Flow IAT Std, Fwd IAT Mean, Fwd IAT Total, Fwd Packets/s, Fwd Header Length, Bwd IAT Mean"
+2026,100,789.3585436344147,"Flow IAT Min, Fwd IAT Min, Init_Win_bytes_backward, Fwd IAT Std, Fwd IAT Max, Flow IAT Max, Init_Win_bytes_forward, Flow IAT Mean, Max Packet Length, Flow IAT Std, Fwd IAT Mean, Fwd IAT Total, Fwd Packets/s, Fwd Header Length, Bwd IAT Mean"

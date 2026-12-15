@@ -1,0 +1,32 @@
+XSS SHAP BACKGROUND SENSITIVITY ANALYSIS
+=================================================================
+Actual XSS records: 98
+Correct XSS: 32
+XSS predicted as Brute Force: 65
+Features: 78
+Background size: 100
+Background seeds: [42, 123, 2026]
+Total runtime seconds: 1935.35
+
+Previous 12 features:
+                Feature  Mean_Feature_Rank  Top_15_Background_Count  Sign_Consistency
+           Flow IAT Min           1.000000                        3               1.0
+Init_Win_bytes_backward           3.000000                        3               1.0
+            Fwd IAT Max           4.333333                        3               1.0
+           Flow IAT Max           6.000000                        3               1.0
+ Init_Win_bytes_forward           7.333333                        3               1.0
+          Flow IAT Mean           7.666667                        3               1.0
+      Max Packet Length           9.000000                        3               1.0
+       Destination Port          18.000000                        0               1.0
+   min_seg_size_forward          19.666667                        0               1.0
+  Fwd Packet Length Std          23.000000                        0               1.0
+      Total Fwd Packets          30.333333                        0               1.0
+ Packet Length Variance          30.333333                        0               1.0
+
+Rank correlations:
+ Seed_A  Seed_B  Spearman_Rank_Correlation
+     42     123                   0.997623
+     42    2026                   0.998634
+    123    2026                   0.995321
+
+Note: Background sensitivity measures how SHAP contributions and feature rankings change under alternative reference samples. It does not establish causal validity or independent-dataset generalization.

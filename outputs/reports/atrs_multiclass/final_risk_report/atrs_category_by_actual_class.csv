@@ -1,0 +1,16 @@
+ActualClass,Low,Moderate,High,Critical
+BENIGN,313950,27,19,263
+Bot,8,7,6,271
+DDoS,1,0,1,19200
+DoS GoldenEye,0,1,0,1542
+DoS Hulk,0,0,14,25913
+DoS Slowhttptest,0,0,0,784
+DoS slowloris,0,0,0,808
+FTP-Patator,0,0,0,890
+Heartbleed,0,0,0,1
+Infiltration,2,0,0,4
+PortScan,4,0,0,13600
+SSH-Patator,0,0,0,483
+Web Attack - Brute Force,0,1,1,218
+Web Attack - Sql Injection,0,0,1,2
+Web Attack - XSS,0,0,0,98

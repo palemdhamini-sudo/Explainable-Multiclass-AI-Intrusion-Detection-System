@@ -1,0 +1,16 @@
+,BENIGN,Bot,DDoS,DoS GoldenEye,DoS Hulk,DoS Slowhttptest,DoS slowloris,FTP-Patator,Heartbleed,Infiltration,PortScan,SSH-Patator,Web Attack - Brute Force,Web Attack - Sql Injection,Web Attack - XSS
+BENIGN,314022,44,2,1,32,5,0,2,0,0,149,0,1,0,1
+Bot,55,237,0,0,0,0,0,0,0,0,0,0,0,0,0
+DDoS,0,0,19202,0,0,0,0,0,0,0,0,0,0,0,0
+DoS GoldenEye,2,0,0,1536,4,1,0,0,0,0,0,0,0,0,0
+DoS Hulk,22,0,0,4,25899,0,0,0,0,0,2,0,0,0,0
+DoS Slowhttptest,1,0,0,0,0,781,2,0,0,0,0,0,0,0,0
+DoS slowloris,5,0,0,0,0,3,800,0,0,0,0,0,0,0,0
+FTP-Patator,4,0,0,0,0,0,0,884,0,0,0,0,1,0,0
+Heartbleed,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Infiltration,1,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+PortScan,5,0,0,0,2,0,0,0,0,0,13595,0,2,0,0
+SSH-Patator,0,0,0,0,0,0,0,0,0,0,0,483,0,0,0
+Web Attack - Brute Force,1,0,0,0,0,0,0,0,0,0,0,0,185,0,35
+Web Attack - Sql Injection,0,0,0,1,0,0,0,0,0,0,0,0,0,2,0
+Web Attack - XSS,1,0,0,0,0,0,0,0,0,0,1,0,66,0,30

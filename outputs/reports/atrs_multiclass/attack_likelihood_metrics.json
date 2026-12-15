@@ -1,0 +1,17 @@
+{
+    "experiment": "Multiclass attack likelihood baseline",
+    "model": "xgboost_weighted_multiclass.pkl",
+    "dataset": "CICIDS2017 untouched test split",
+    "test_records": 378120,
+    "number_of_classes": 15,
+    "number_of_features": 78,
+    "formula": "100 * (1 - P(BENIGN))",
+    "attack_probability_auc": 0.9999775996375275,
+    "attack_probability_average_precision": 0.9998872291750047,
+    "attack_probability_brier_score": 0.000734850240405649,
+    "binary_attack_precision_at_0_5": 0.9956019276657465,
+    "binary_attack_recall_at_0_5": 0.9996241837741344,
+    "binary_attack_f1_at_0_5": 0.9976090014064698,
+    "mean_attack_probability": 0.1694658100605011,
+    "mean_attack_likelihood_score": 16.94658088684082
+}
